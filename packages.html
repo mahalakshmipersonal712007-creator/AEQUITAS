@@ -758,7 +758,10 @@
       const res  = await fetch(`${API}/api/admin/assign`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ warehouse_id: admin.warehouse_id }),
+        body: JSON.stringify({
+          warehouse_id: admin.warehouse_id,
+          delivery_date: document.getElementById('uploadDate').value,
+        }),
       });
       const data = await res.json();
       document.getElementById('progressOverlay').classList.remove('show');

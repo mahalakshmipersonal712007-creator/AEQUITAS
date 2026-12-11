@@ -133,8 +133,8 @@
 
 <script>
   // ── Config ───────────────────────────────────────────────────────────────────
-  const API          = 'https://aequitas-new.onrender.com';
-  const TRACKER_PAGE = 'https://aequitas-new.onrender.com/tracker.html';
+const API = window.location.origin;
+  const TRACKER_PAGE = `${window.location.origin}/tracker.html`;
   const QR_API       = 'https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=';
 
   // ── Auth guard — localStorage (matches login.html / packages.html) ────────────
