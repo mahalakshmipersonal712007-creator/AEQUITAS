@@ -1,0 +1,2 @@
+# AEQUITAS
+AEQUITAS Web Application
