@@ -22,7 +22,17 @@ from auth_routes import auth_bp
 # ─── App setup ───────────────────────────────────────────────────────────────
 
 app = Flask(__name__)
-CORS(app)
+CORS(
+    app,
+    resources={
+        r"/api/*": {
+            "origins": ["https://mahalakshmipersonal712007-creator.github.io"]
+        }
+    },
+    supports_credentials=True,
+    allow_headers=["Content-Type", "Authorization"],
+    methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"]
+)
 
 # Register blueprints
 app.register_blueprint(auth_bp)
